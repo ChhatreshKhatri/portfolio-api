@@ -1,1 +1,0 @@
-npm i -D @cloudflare/vitest-plugin@latest @types/node@latest typescript@latest wrangler@latest vitest@latest

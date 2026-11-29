@@ -24,7 +24,10 @@
           "name": "AI Sales Assistant",
           "details": [
             "Engineered an AI-driven sales enablement application using Next.js 16+ and Tailwind CSS v4, integrating AskPG AI/ML models to dynamically analyze complex PDF/PPT product collateral.",
-            "Architected interactive Voice Roleplay AI and responsive conversational chat interfaces, accelerating product discovery and sprint velocity via Agentic AI workflows."
+            "Built responsive, reusable frontend experiences with Next.js 16+ and Tailwind CSS v4, supporting product discovery, conversational chat, and interactive Voice Roleplay AI.",
+            "Translated Figma designs into production-ready, responsive UI components by leveraging the Global Design System, aligning the application interface with design specifications.",
+            "Used GitHub Copilot with the SonarQube MCP to support AI-assisted implementation and code-quality reviews, helping identify and resolve issues during development.",
+            "Applied Agentic AI workflows to accelerate product discovery and development iteration."
           ]
         },
         {
