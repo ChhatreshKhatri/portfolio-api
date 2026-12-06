@@ -11,7 +11,7 @@
       "description": "A comprehensive agricultural platform that streamlines livestock health tracking, automated inventory management, and real-time resource coordination across farming communities.",
       "highlightsList": [
         "Problem: Disconnected livestock health tracking and manual inventory audits across regional farm operations.",
-        "Solution: Architected modular .NET Core RESTful endpoints with Entity Framework Core and normalized SQL Server schema for audit logging.",
+        "Solution: Built a .NET Core REST API with Entity Framework Core and a normalized SQL Server schema for audit logging.",
         "Outcome: Instant livestock record retrieval, scheduled medical alerts, and SSR-optimized dashboard rendering in Next.js 15."
       ],
       "image": "https://cdn.chhatreshkhatri.com/images/FarmConnect.webp",
@@ -163,7 +163,7 @@
       ],
       "tags": [
         {
-          "name": "Alicms",
+          "name": "AliCMS",
           "url": "https://cdn.chhatreshkhatri.com/icons/Alicms.svg"
         },
         {

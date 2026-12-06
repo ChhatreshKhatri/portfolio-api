@@ -1,6 +1,6 @@
 {
   "intro": "Product Builder & AI Engineer",
-  "content": "Full-Stack Software Engineer specializing in Next.js, React, TypeScript, .NET, cloud infrastructure, and intelligent automation. Driven by clean architecture, resilient distributed systems, and modern AI workflows.",
+  "content": "Full-Stack Software Engineer specializing in Next.js, React, TypeScript, Java, cloud infrastructure, and intelligent automation. Driven by clean architecture, resilient distributed systems, and modern AI workflows.",
   "pic": "https://cdn.chhatreshkhatri.com/images/ChhatreshKhatri.webp",
   "roles": [
     "Full-Stack Software Engineer",
@@ -77,7 +77,7 @@
       "description": "A comprehensive agricultural platform that streamlines livestock health tracking, automated inventory management, and real-time resource coordination across farming communities.",
       "highlightsList": [
         "Problem: Disconnected livestock health tracking and manual inventory audits across regional farm operations.",
-        "Solution: Architected modular .NET Core RESTful endpoints with Entity Framework Core and normalized SQL Server schema for audit logging.",
+        "Solution: Built a .NET Core REST API with Entity Framework Core and a normalized SQL Server schema for audit logging.",
         "Outcome: Instant livestock record retrieval, scheduled medical alerts, and SSR-optimized dashboard rendering in Next.js 15."
       ],
       "image": "https://cdn.chhatreshkhatri.com/images/FarmConnect.webp",
@@ -217,13 +217,12 @@
     {
       "icon": "💻",
       "title": "Full-Stack Web Platforms",
-      "description": "Architecting end-to-end, high-performance web applications with Next.js (App Router, SSR/ISR), Astro.js, React 19, and TypeScript, backed by modular, type-safe RESTful APIs engineered in .NET Core, Java, and Node.js.",
+      "description": "Architecting end-to-end, high-performance web applications with Next.js (App Router, SSR/ISR), Astro.js, React 19, and TypeScript, backed by modular, type-safe RESTful APIs engineered in Java and Node.js.",
       "tags": [
         "Next.js",
         "Astro.js",
         "React",
         "TypeScript",
-        ".NET Core",
         "Java",
         "Node.js",
         "Tailwind CSS"
