@@ -18,8 +18,18 @@ describe('Portfolio API worker', () => {
 	it('responds with about data (integration style)', async () => {
 		const response = await SELF.fetch('https://example.com/about');
 		expect(response.status).toBe(200);
-		const data = (await response.json()) as { content: { title: string } };
+		const data = (await response.json()) as {
+			content: { title: string };
+			achievements: { title: string; url: string }[];
+		};
 		expect(data.content.title).toBe('Professional Summary');
+		expect(
+			data.achievements.some(
+				({ title, url }) =>
+					title === 'Professional Cloud Developer Certification' &&
+					url === 'https://www.credly.com/badges/58c163fb-def1-4afc-b68e-b4ba7b97ebb8',
+			),
+		).toBe(true);
 	});
 
 	it('responds with projects data', async () => {

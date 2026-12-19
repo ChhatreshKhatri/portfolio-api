@@ -79,6 +79,15 @@
   ],
   "achievements": [
     {
+      "title": "Professional Cloud Developer Certification",
+      "description": "Google Cloud",
+      "icon": "https://cdn.chhatreshkhatri.com/icons/GoogleCloud.svg",
+      "url": "https://www.credly.com/badges/58c163fb-def1-4afc-b68e-b4ba7b97ebb8",
+      "linkText": "Verify Credential",
+      "linkIcon": "https://cdn.chhatreshkhatri.com/icons/Link.svg",
+      "award": "Official Credential"
+    },
+    {
       "title": "AWS Certified AI Practitioner",
       "description": "Amazon Web Services Training and Certification",
       "icon": "https://cdn.chhatreshkhatri.com/icons/AWSCertified.svg",
