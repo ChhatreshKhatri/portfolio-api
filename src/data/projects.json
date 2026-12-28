@@ -11,7 +11,7 @@
       "description": "A comprehensive agricultural platform that streamlines livestock health tracking, automated inventory management, and real-time resource coordination across farming communities.",
       "highlightsList": [
         "Problem: Disconnected livestock health tracking and manual inventory audits across regional farm operations.",
-        "Solution: Built a .NET Core REST API with Entity Framework Core and a normalized SQL Server schema for audit logging.",
+        "Solution: Built a modular Hono REST API on Cloudflare Workers backed by Cloudflare D1 with normalized relational tables and audit logging.",
         "Outcome: Instant livestock record retrieval, scheduled medical alerts, and SSR-optimized dashboard rendering in Next.js 15."
       ],
       "image": "https://cdn.chhatreshkhatri.com/projects/FarmConnect.webp",
@@ -29,20 +29,20 @@
       ],
       "tags": [
         {
-          "name": ".NET Core",
-          "url": "https://cdn.chhatreshkhatri.com/icons/DotNET.svg"
+          "name": "Cloudflare Workers",
+          "url": "https://cdn.chhatreshkhatri.com/icons/Cloudflare.svg"
+        },
+        {
+          "name": "Cloudflare D1",
+          "url": "https://cdn.chhatreshkhatri.com/icons/Cloudflare.svg"
         },
         {
           "name": "Next.js",
           "url": "https://cdn.chhatreshkhatri.com/icons/Next.svg"
         },
         {
-          "name": "SQL Server",
-          "url": "https://cdn.chhatreshkhatri.com/icons/MsSQL.svg"
-        },
-        {
-          "name": "Azure",
-          "url": "https://cdn.chhatreshkhatri.com/icons/Azure.svg"
+          "name": "TypeScript",
+          "url": "https://cdn.chhatreshkhatri.com/icons/TypeScript.svg"
         }
       ]
     },
