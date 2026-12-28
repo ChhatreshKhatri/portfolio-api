@@ -14,7 +14,7 @@
         "Solution: Built a .NET Core REST API with Entity Framework Core and a normalized SQL Server schema for audit logging.",
         "Outcome: Instant livestock record retrieval, scheduled medical alerts, and SSR-optimized dashboard rendering in Next.js 15."
       ],
-      "image": "https://cdn.chhatreshkhatri.com/images/FarmConnect.webp",
+      "image": "https://cdn.chhatreshkhatri.com/projects/FarmConnect.webp",
       "links": [
         {
           "type": "Live Link",
@@ -56,7 +56,7 @@
         "Solution: Integrated Cloudflare R2 object storage with signed edge URLs for direct, low-latency browser uploads.",
         "Outcome: Granular asset tagging, instant client search, zero egress costs, and sub-second asset delivery."
       ],
-      "image": "https://cdn.chhatreshkhatri.com/images/Dlouck.webp",
+      "image": "https://cdn.chhatreshkhatri.com/projects/Dlouck.webp",
       "links": [
         {
           "type": "Live Link",
@@ -102,7 +102,7 @@
         "Solution: Engineered high-concurrency Node.js/Express API that calculates hits and dynamically compiles parameterized SVG graphics.",
         "Outcome: Serves live hit counters with low-latency edge caching across hundreds of open-source profile views."
       ],
-      "image": "https://cdn.chhatreshkhatri.com/images/VisitsCounter.webp",
+      "image": "https://cdn.chhatreshkhatri.com/projects/VisitsCounter.webp",
       "links": [
         {
           "type": "Live Link",
@@ -148,7 +148,7 @@
         "Solution: Utilized AliCMS structured schemas, Alibaba Cloud CDN edge caching, and serverless compute pipelines.",
         "Outcome: Global 2nd Place Winner out of 2,043 developers internationally, evaluated on architecture, UX, and performance."
       ],
-      "image": "https://cdn.chhatreshkhatri.com/images/RamaaCreations.webp",
+      "image": "https://cdn.chhatreshkhatri.com/projects/RamaaCreations.webp",
       "links": [
         {
           "type": "Blog Link",
