@@ -20,7 +20,7 @@ export function handlePreflight(baseHeaders: Record<string, string>): Response {
 		status: 204,
 		headers: {
 			...baseHeaders,
-			'Access-Control-Allow-Methods': 'GET, POST, HEAD, OPTIONS',
+			'Access-Control-Allow-Methods': 'GET, HEAD, OPTIONS',
 			'Access-Control-Allow-Headers': 'Content-Type, Accept',
 			'Access-Control-Max-Age': '86400',
 		},

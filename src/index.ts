@@ -1,6 +1,5 @@
 import { buildBaseHeaders, handlePreflight } from './lib/cors';
 import { handlePageRoute } from './routes/pages';
-import { handleVisitsRoute } from './routes/visits';
 
 export default {
 	async fetch(req, env): Promise<Response> {
@@ -10,10 +9,6 @@ export default {
 
 			if (req.method === 'OPTIONS') {
 				return handlePreflight(baseHeaders);
-			}
-
-			if (url.pathname === '/visits') {
-				return handleVisitsRoute(req, env, url, baseHeaders);
 			}
 
 			return handlePageRoute(req, url.pathname, baseHeaders);
