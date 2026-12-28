@@ -13,10 +13,17 @@ function normalizeSite(raw: string | null): string {
 	return /^[a-z0-9.-]{1,100}$/.test(cleaned) ? cleaned : DEFAULT_SITE;
 }
 
-async function computeVisitorHash(req: Request, site: string, salt: string): Promise<string> {
-	const ip = req.headers.get('CF-Connecting-IP') ?? req.headers.get('X-Forwarded-For')?.split(',')[0]?.trim() ?? 'unknown';
-	const ua = req.headers.get('User-Agent') ?? 'unknown';
-	const data = new TextEncoder().encode(`${site}|${ip}|${ua}|${salt}`);
+function normalizeVisitorId(raw: string | null): string | null {
+	if (!raw) return null;
+	const cleaned = raw.trim();
+	return /^[a-zA-Z0-9_-]{8,128}$/.test(cleaned) ? cleaned : null;
+}
+
+async function computeVisitorHash(req: Request, site: string, salt: string, visitorId: string | null): Promise<string> {
+	const identity = visitorId
+		? `vid:${visitorId}`
+		: `${req.headers.get('CF-Connecting-IP') ?? req.headers.get('X-Forwarded-For')?.split(',')[0]?.trim() ?? 'unknown'}|${req.headers.get('User-Agent') ?? 'unknown'}`;
+	const data = new TextEncoder().encode(`${site}|${identity}|${salt}`);
 	const digest = await crypto.subtle.digest('SHA-256', data);
 	return Array.from(new Uint8Array(digest))
 		.map((b) => b.toString(16).padStart(2, '0'))
@@ -68,7 +75,8 @@ export async function handleVisitsRoute(
 
 	if (req.method === 'POST') {
 		const isPing = url.searchParams.get('mode') === 'ping';
-		const visitorHash = await computeVisitorHash(req, site, env.VISITS_SALT);
+		const visitorId = normalizeVisitorId(url.searchParams.get('vid'));
+		const visitorHash = await computeVisitorHash(req, site, env.VISITS_SALT, visitorId);
 
 		const stmts: D1PreparedStatement[] = [];
 		if (!isPing) {
