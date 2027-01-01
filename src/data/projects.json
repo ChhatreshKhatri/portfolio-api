@@ -47,9 +47,55 @@
       ]
     },
     {
+      "heading": "Quovra",
+      "subHeading": "AI-Powered Community Q&A Platform",
+      "featured": true,
+      "description": "A modern community Q&A and discussion platform where human curiosity meets AI intelligence. Features streaming Gemini AI answers, discussion summaries, optional AI writing assistance, keyboard-first search (Ctrl+K), and topic-driven discovery.",
+      "highlightsList": [
+        "Problem: Traditional Q&A platforms separate fast AI assistance from thoughtful community discussions, making long threads hard to scan.",
+        "Solution: Built a full-stack Next.js 16 App Router platform with MongoDB, streaming Gemini API responses, and a clear separation between human replies and AI-generated insights.",
+        "Outcome: Delivers real-time streamed answers, structured discussion summaries, draft-safe AI question refinement, and fast Ctrl+K discovery."
+      ],
+      "image": "https://cdn.chhatreshkhatri.com/projects/Quovra.webp",
+      "links": [
+        {
+          "type": "Live Link",
+          "url": "https://quovra.chhatreshkhatri.com/",
+          "icon": "https://cdn.chhatreshkhatri.com/icons/Link.svg"
+        },
+        {
+          "type": "GitHub Repo",
+          "url": "https://github.com/ChhatreshKhatri/quovra",
+          "icon": "https://cdn.chhatreshkhatri.com/icons/Link.svg"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Next.js",
+          "url": "https://cdn.chhatreshkhatri.com/icons/Next.svg"
+        },
+        {
+          "name": "React",
+          "url": "https://cdn.chhatreshkhatri.com/icons/React.svg"
+        },
+        {
+          "name": "TypeScript",
+          "url": "https://cdn.chhatreshkhatri.com/icons/TypeScript.svg"
+        },
+        {
+          "name": "MongoDB",
+          "url": "https://cdn.chhatreshkhatri.com/icons/MongoDB.svg"
+        },
+        {
+          "name": "Tailwind CSS",
+          "url": "https://cdn.chhatreshkhatri.com/icons/Tailwind.svg"
+        }
+      ]
+    },
+    {
       "heading": "DLouck",
       "subHeading": "Cloud Asset Management Platform",
-      "featured": true,
+      "featured": false,
       "description": "A modern cloud asset management platform powered by Cloudflare R2 storage. Features a secure admin control panel with lightning-fast uploads, instant global search, and dynamic folder hierarchies with dark/light theme support.",
       "highlightsList": [
         "Problem: High cloud egress bandwidth fees and sluggish multi-file synchronization with conventional cloud buckets.",

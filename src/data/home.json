@@ -113,25 +113,25 @@
       ]
     },
     {
-      "heading": "DLouck",
-      "subHeading": "Cloud Asset Management Platform",
+      "heading": "Quovra",
+      "subHeading": "AI-Powered Community Q&A Platform",
       "featured": true,
-      "description": "A modern asset management platform powered by Cloudflare R2 storage and built with Next.js. Features a secure admin control panel with lightning-fast upload/delete capabilities, instant search, dynamic folder management, and full dark/light theme support.",
+      "description": "A modern community Q&A and discussion platform where human curiosity meets AI intelligence. Features streaming Gemini AI answers, discussion summaries, optional AI writing assistance, keyboard-first search (Ctrl+K), and topic-driven discovery.",
       "highlightsList": [
-        "Problem: High cloud egress bandwidth fees and sluggish multi-file synchronization with conventional cloud buckets.",
-        "Solution: Integrated Cloudflare R2 object storage with signed edge URLs for direct, low-latency browser uploads.",
-        "Outcome: Granular asset tagging, instant client search, zero egress costs, and sub-second asset delivery."
+        "Problem: Traditional Q&A platforms separate fast AI assistance from thoughtful community discussions, making long threads hard to scan.",
+        "Solution: Built a full-stack Next.js 16 App Router platform with MongoDB, streaming Gemini API responses, and a clear separation between human replies and AI-generated insights.",
+        "Outcome: Delivers real-time streamed answers, structured discussion summaries, draft-safe AI question refinement, and fast Ctrl+K discovery."
       ],
-      "image": "https://cdn.chhatreshkhatri.com/projects/Dlouck.webp",
+      "image": "https://cdn.chhatreshkhatri.com/projects/Quovra.webp",
       "links": [
         {
           "type": "Live Link",
-          "url": "https://dlouck.com/",
+          "url": "https://quovra.chhatreshkhatri.com/",
           "icon": "https://cdn.chhatreshkhatri.com/icons/Link.svg"
         },
         {
           "type": "GitHub Repo",
-          "url": "https://github.com/ChhatreshKhatri/DLouck",
+          "url": "https://github.com/ChhatreshKhatri/quovra",
           "icon": "https://cdn.chhatreshkhatri.com/icons/GitHub.svg"
         }
       ],
@@ -149,8 +149,8 @@
           "url": "https://cdn.chhatreshkhatri.com/icons/TypeScript.svg"
         },
         {
-          "name": "Cloudflare",
-          "url": "https://cdn.chhatreshkhatri.com/icons/Cloudflare.svg"
+          "name": "MongoDB",
+          "url": "https://cdn.chhatreshkhatri.com/icons/MongoDB.svg"
         },
         {
           "name": "Tailwind CSS",
